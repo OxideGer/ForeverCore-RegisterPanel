@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="images/forevercore-banner.png" alt="ForeverCore - Register Panel" width="860">
+
 # Register Panel
 
 **Players create their own account in the browser.**
